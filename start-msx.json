@@ -1,0 +1,26 @@
+{
+  "name": "Portal",
+  "type": "list",
+  "extension": "{ico:msx-white:event} {now:date:dd.mm.yyyy}{tb}{ico:msx-white:access-time} {now:time:hh:mm}",
+  "background": "http://msx.cc.ua/msx/img/bg.png",
+  "headline": "Media Station X App Store",
+  "version": "1.0.0",
+  "parameter": "content:http://msx.cc.ua/msx/start.json",
+  "action": "[settings:validate_links:0|home]",
+  "dictionary": "http://msx.cc.ua/msx/lang/ru.json",
+  "launcher": {
+    "image": "http://msx.cc.ua/msx/img/sparow.png"
+  },
+  "template": {
+    "type": "separate",
+    "layout": "0,0,2,3",
+    "color": "msx-glass"
+  },
+  "items": [
+    {
+      "title": "VoKino",
+      "image": "http://msx.cc.ua/msx/img/vokino.jpg",
+      "action": "link:https://vokino.pro/msx/start.json"
+    }
+  ]
+}
